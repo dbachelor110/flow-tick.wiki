@@ -1,3 +1,2 @@
 a demo gif
-
-![flowtick demo](https://github.com/user-attachments/assets/f355cf10-298b-410e-892c-894447c1e6eb)
+![flowtick demo min](https://github.com/user-attachments/assets/db4db79a-50fb-4b28-95b2-dea6c0babc01)
